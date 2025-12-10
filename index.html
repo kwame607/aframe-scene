@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>practice</title>
+    <link rel="stylesheet" href="practice.css"/>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+<body>
+    <a-scene shadow="type: enabled" position="0 0.8 -3.5">
+        <a-assets>
+            <img id="woodTex" src="images/woodtexture.avif">
+            
+            <img id="leaves" src="images/leaves.jpeg">
+            <img id="metal" src="images/woodtexture.avif">
+            <img id="tarp" src="images/glass.jpg">
+            <img id="grass" src="images/grass.avif">
+            <img id="bark" src="images/bark.jpg">
+            <img id="miloTex" src="images/milo.jpg">
+            <img id="milkTex" src="images/milk.jpeg">
+        </a-assets>
+        
+        <!-- Table -->
+        <a-box width="1.6" height="0.1" depth="3"  rotation="0 0 0" src="#woodTex" shadow="cast: true; receive: true">
+            <a-box position="-0.45 -0.7 1.45" width="0.1" height="1.4" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 -0.7 1.45" width="0.1" height="1.4" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="-0.45 -0.7 -1.45" width="0.1" height="1.4" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 -0.7 -1.45" width="0.1" height="1.4" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+        </a-box>
+
+        <!-- Right seat -->
+        <a-box position="1.5 -0.4 0" width="1" height="0.1" depth="1.5" src="#woodTex" shadow="cast: true; receive: true">
+            <!-- legs -->
+            <a-box position="-0.45 -0.5 0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 -0.5 0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="-0.45 -0.5 -0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 -0.5 -0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 0.5 0" width="0.1" height="1" depth="1.5" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        </a-box>
+
+        <!-- left seat -->
+        <a-box position="-1.5 -0.4 0" width="1" height="0.1" depth="1.5" src="#woodTex" shadow="cast: true; receive: true">
+            <!-- legs -->
+            <a-box position="-0.45 -0.5 0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 -0.5 0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="-0.45 -0.5 -0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="0.45 -0.5 -0.7" width="0.1" height="1" depth="0.1" src="#metal" shadow="cast: true; receive: true"></a-box>
+            <a-box position="-0.45 0.5 0" width="0.1" height="1" depth="1.5" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        </a-box>
+
+       
+        <!-- First cup -->
+        <a-cylinder position="0.2 0.15 0" radius="0.1" height="0.2" shadow="cast: true; receive: true"></a-cylinder>
+
+        <!-- Second cup-->
+        <a-cylinder position="-0.25 0.15 0" radius="0.1" height="0.2" shadow="cast: true; receive: true">
+        </a-cylinder>
+
+        <!-- Milo tin -->
+        <a-cylinder position="0 0.15 0.5" radius="0.15" height="0.2"
+            material="src: #miloTex; side: double; repeat: 1 1"
+            shadow="cast: true; receive: true">
+        </a-cylinder>
+
+
+        <!-- Milk tin -->
+        <a-cylinder position="-0.3 0.15 0.5" radius="0.1" height="0.2"
+            material="src: #milkTex; side: double; repeat: 1 1"
+            shadow="cast: true; receive: true">
+        </a-cylinder>
+
+        
+        <!-- Floor -->
+        <a-plane position="0 -1.4 0" rotation="-90 0 0" width="30" height="30" src="#grass" repeat="15 15" shadow="cast: true; receive: true"></a-plane>
+
+        <!-- Sky -->
+        <a-sky color="#87CEEB" shadow="cast: true; receive: true"></a-sky>
+
+        <!-- Fence -->
+        <a-box position="0 -0.3 -14.75" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2" shadow="cast: true; receive: true"></a-box>
+        <a-box position="0 1 -14.75" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2" shadow="cast: true; receive: true"></a-box>
+
+        <a-box position="0 -0.3 14.75" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2" shadow="cast: true; receive: true"></a-box>
+        <a-box position="0 1 14.75" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2" shadow="cast: true; receive: true"></a-box>
+
+        <a-box position="15 -0.3 0" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2" rotation="0 90 0" shadow="cast: true; receive: true"></a-box>
+        <a-box position="15 1 0" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2"  rotation="0 90 0" shadow="cast: true; receive: true"></a-box>
+
+        <a-box position="-15 -0.3 0" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2" rotation="0 90 0" shadow="cast: true; receive: true"></a-box>
+        <a-box position="-15 1 0" width="30" height="0.5" depth="0.5" src="#woodTex" repeat="40 2"  rotation="0 90 0" shadow="cast: true; receive: true"></a-box>
+
+        <!-- Fence pole -->
+        <a-box position="-15 0 -14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        <a-box position="0 0 -14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        <a-box position="15 0 -14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        <a-box position="-15 0 0" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        <a-box position="-15 0 14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+
+        <a-box position="-2 0 14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        <a-box position="2 0 14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+
+        <a-box position="15 0 14.75" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+        <a-box position="15 0 0" width="0.5" depth="0.5" height="3" src="#woodTex" shadow="cast: true; receive: true"></a-box>
+
+        <!-- legs -->
+        <a-cylinder position="0 0.6 -4" radius="0.1" height="4" src="#metal" repeat="2 5" shadow="cast: true; receive: true"></a-cylinder>
+        <a-cylinder position="-4 0.6 0" radius="0.1" height="4" src="#metal" repeat="2 5" shadow="cast: true; receive: true"></a-cylinder>
+        <a-cylinder position="4 0.6 0" radius="0.1" height="4" src="#metal" repeat="2 5" shadow="cast: true; receive: true"></a-cylinder>
+        <a-cylinder position="0 0.6 4" radius="0.1" height="4" src="#metal" repeat="2 5" shadow="cast: true; receive: true"></a-cylinder>
+
+        <!-- Canopy -->
+        <a-entity geometry="primitive: cone; radiusBottom: 6; radiusTop: 0; height: 1.5" position="0 3.1 0" material="src: #tarp; repeat: 5 5" shadow="cast: true; receive: true"></a-entity>
+        
+        <!-- Camera -->
+        <a-box position="4 0 8" rotation="0 25 0" width="0" depth="0" shadow="cast: true; receive: true">
+            <a-camera look-controls="wasd-controls" wasd-controls="fly: true"></a-camera>
+        </a-box>
+
+        <!-- lighting -->
+        <a-light type="ambient" color="#ffffff" intensity="0.5"></a-light>
+        <a-light type="hemisphere" color="#ffffff" groundColor="#808080" intensity="0.7"></a-light>
+
+        <a-light type="directional" position="2 4 2"
+                 intensity="0.5" cast-shadow="true"
+                 shadow-map-height="2048" shadow-map-width="2048">
+        </a-light>
+        
+        <a-light light="type: directional; castShadow:true; mapSize: 2048 2048;" position="1 1 1"></a-light>
+
+    </a-scene>
+</body>
+</html>
